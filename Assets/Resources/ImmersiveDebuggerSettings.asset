@@ -28,13 +28,13 @@ MonoBehaviour:
   immersiveDebuggerDisplayAtStartup: 1
   enableOnlyInDebugBuild: 0
   showInspectors: 1
-  showConsole: 0
+  showConsole: 1
   followOverride: 1
   rotateOverride: 0
-  showInfoLog: 0
+  showInfoLog: 1
   showWarningLog: 1
   showErrorLog: 1
-  collapsedIdenticalLogEntries: 0
+  collapsedIdenticalLogEntries: 1
   maximumNumberOfLogEntries: 1000
   panelDistance: 1
   createEventSystem: 1
@@ -50,7 +50,7 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 168f7a776bb65884397aab8376e40c7d, type: 2}
   useCustomIntegrationConfig: 0
   customIntegrationConfigClassName: 
-  hierarchyViewShowsPrivateMembers: 0
+  hierarchyViewShowsPrivateMembers: 1
   clickButton: 8193
   toggleFollowTranslationButton: 0
   toggleFollowRotationButton: 0

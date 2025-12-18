@@ -1,0 +1,1 @@
+P:\Unity Project\Work\ChArUcoDetect\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\build\intermediates\cxx\RelWithDebInfo\2rh5h392\obj\arm64-v8a
